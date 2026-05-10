@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College / Exam Admin</title>
+    <!-- Bootstrap CSS: grid, cards, utilities for responsive layout -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Fixed sidebar + offset main area (classic admin layout) */
+        .sidebar { width: 220px; min-height: 100vh; position: fixed; background: #1a1a2e; color: #fff; }
+        .sidebar a { display: block; color: #ccc; padding: 12px 20px; text-decoration: none; }
+        .sidebar a:hover, .sidebar a.active { background: #16213e; color: #fff; }
+        .main { margin-left: 220px; padding: 20px; background: #f5f5f5; min-height: 100vh; }
+        /* Stack sidebar on small screens (responsive) */
+        @media (max-width: 768px) {
+            .sidebar { width: 100%; position: relative; min-height: auto; }
+            .main { margin-left: 0; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="sidebar">
+        <h5 class="p-3 border-bottom border-secondary">EduStore Admin</h5>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="registration.html">Registration</a>
+        <a href="student-list.html">Student List</a>
+    </nav>
+
+    <main class="main">
+        <h2 class="mb-4">Dashboard</h2>
+        <!-- Bootstrap row + col-*: cards reflow on tablet/phone -->
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card text-white bg-primary p-3"><small>Students</small><h3>4,582</h3></div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-success p-3"><small>Active Exams</small><h3>38</h3></div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-dark bg-warning p-3"><small>Pass rate</small><h3>87%</h3></div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-danger p-3"><small>Store orders (e‑commerce)</small><h3>1.2k</h3></div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-info p-3"><small>Courses</small><h3>126</h3></div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-dark p-3"><small>Faculty</small><h3>215</h3></div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
